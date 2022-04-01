@@ -1,0 +1,6 @@
+<svg width="158" height="175" viewBox="0 0 158 175" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 12C0 5.37259 5.37258 0 12 0H137C143.627 0 149 5.37258 149 12V175H0V12Z" fill="#0E3B41"/>
+<path d="M0 106C2.38695 106 4.67613 105.052 6.36396 103.364C8.05179 101.676 9 99.3869 9 97C9 94.6131 8.05179 92.3239 6.36396 90.636C4.67614 88.9482 2.38695 88 2.14577e-06 88L0 106Z" fill="white"/>
+<circle cx="149" cy="97" r="9" fill="white"/>
+<line x1="23" y1="96.75" x2="125" y2="96.75" stroke="white" stroke-width="0.5" stroke-dasharray="2 2"/>
+</svg>
